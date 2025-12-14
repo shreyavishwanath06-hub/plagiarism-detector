@@ -1,0 +1,12 @@
+file_a,file_b,label
+report_sources/source1_original.txt,report_sources/source1_paraphrased.txt,1
+report_sources/source1_original.txt,report_sources/unrelated1.txt,0
+report_sources/source1_paraphrased.txt,report_sources/unrelated1.txt,0
+
+report_sources/source2_original.txt,report_sources/source2_paraphrased.txt,1
+report_sources/source2_original.txt,report_sources/unrelated2.txt,0
+report_sources/source2_paraphrased.txt,report_sources/unrelated2.txt,0
+
+report_sources/source1_original.txt,report_sources/unrelated2.txt,0
+report_sources/source2_original.txt,report_sources/unrelated1.txt,0
+report_sources/source1_paraphrased.txt,report_sources/source2_paraphrased.txt,0

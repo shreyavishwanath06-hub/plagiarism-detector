@@ -1,0 +1,2 @@
+Machine learning is an area of artificial intelligence that tries to build systems which learn patterns from examples instead of being hard coded. In supervised learning we provide input data together with labels so that the algorithm can learn a mapping. These techniques are used in spam filters and recommendation systems. 
+In the second part of this report I will discuss my own ideas about how to teach students basic concepts using small projects.

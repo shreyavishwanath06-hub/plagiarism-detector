@@ -1,0 +1,3 @@
+Computer networks make it possible for many devices to exchange data and share resources over cables or wireless links. On the global Internet, the TCP/IP protocol suite is used so that information can be broken into packets and forwarded across multiple routers until it reaches its destination. At the application layer, protocols such as HTTP for web traffic and SMTP for email define how messages are formatted and delivered to users.
+
+In this report I will also briefly describe some examples of network security issues and how encryption and authentication can help protect communication from attackers.

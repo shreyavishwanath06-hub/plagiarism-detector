@@ -1,0 +1,14 @@
+file_a,file_b,label
+code_reference/ref1.c,code_reference/ref1_copy.c,1
+code_reference/ref1.c,code_reference/unrelated1.c,0
+
+code_reference/ref2.py,code_reference/ref2_renamed.py,1
+code_reference/ref2.py,code_reference/unrelated2.py,0
+
+code_reference/ref3.c,code_reference/ref3_varchange.c,1
+code_reference/ref3.c,code_reference/unrelated1.c,0
+code_reference/ref3.c,code_reference/unrelated3.c,0
+
+code_reference/ref4.py,code_reference/ref4_stylechange.py,1
+code_reference/ref4.py,code_reference/unrelated2.py,0
+code_reference/ref4.py,code_reference/unrelated4.py,0
